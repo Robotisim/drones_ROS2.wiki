@@ -21,7 +21,7 @@ The project also includes launch files for initializing a drone simulation in Ga
     ```
 - Open a terminal and run the following command to launch Drone Following Tb3 Project
     ```
-    ros2 launch drive_drone p1_b_tb3_drone_gazebo.launch
+    ros2 launch drive_drone p1_b_tb3_drone_gazebo.launch.py
     ```
 
 ### Nodes
