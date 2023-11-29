@@ -15,6 +15,11 @@ The project also includes launch files for initializing a drone simulation in Ga
     ```
     colcon build && source install/setup.bash
     ```
+- Submodules Initialize
+    ```
+    git submodule init
+    git submodule update
+    ```
 - Export turtlebot3 model
     ```
     export TURTLEBOT3_MODEL=waffle_pi
